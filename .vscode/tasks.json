@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build echo",
+      "type": "process",
+      "command": "/usr/bin/clang",
+      "args": [
+        "-g",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "${workspaceFolder}/myecho.c",
+        "-o",
+        "${workspaceFolder}/myecho"
+      ],
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
