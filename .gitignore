@@ -11,3 +11,6 @@
 
 # macOS metadata.
 .DS_Store
+
+# vscode settings.
+.vscode/
